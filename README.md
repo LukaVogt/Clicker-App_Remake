@@ -4,7 +4,7 @@ Meine dritte Android-App!
 Dieses Projekt baut auf den Grundlagen meiner ersten Klicker-App auf.
 Sie führt aber ein interaktives Zwei-Spieler-System, dynamische Spiel-Logik und ein separates Einstellungsmenü ein.
 
-Direkt zum Code 👉 [HIER LINK ZU DEINER MAINACTIVITY EINFÜGEN]
+Direkt zum Code 👉 https://github.com/LukaVogt/Clicker-App_Remake/blob/master/app/src/main/java/com/luka/punktecounter/MainActivity.kt
 
 ## 🚀 Was das Projekt kann:
 * **Duell-Modus:** Zwei Spieler können unabhängig voneinander ihre Punkte per Knopfdruck hochzählen (Rot vs. Blau).
