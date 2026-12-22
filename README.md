@@ -19,6 +19,10 @@ Im 2×-Modus zählen sowohl das Hochzählen als auch „Manipulieren“ doppelt.
 - Mit `when` zwischen Spiel und Einstellungen wechseln
 - Den Multiplikator und die Button-Farbe abhängig vom Zustand ändern
 
+## KI-Unterstützung
+
+Für den 2×-Schalter in den Einstellungen habe ich KI-Unterstützung genutzt.
+
 ## Technologien
 
 - Kotlin
